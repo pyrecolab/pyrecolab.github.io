@@ -8,7 +8,7 @@ project:
   resources:
     - favicon.ico
     - assets/fonts/*.woff2
-    - fleco-favicon.svg
+    - pyreco-favicon.svg
     - apple-touch-icon.png
     - icon-192.png
     - icon-512.png
@@ -20,13 +20,13 @@ website:
   description: "Fire and Landscape Ecology Lab, Universitat de Lleida"
   # When the custom domain is ready, put it here (e.g. https://www.pyrecolab.org)
   site-url: "https://pyrecolab.github.io"
-  favicon: fleco-favicon.svg
-  image: assets/logo/fleco-social.png
+  favicon: pyreco-favicon.svg
+  image: assets/logo/pyreco-social.png
   open-graph: true
   page-navigation: false
   back-to-top-navigation: false
   navbar:
-    logo: assets/logo/fleco-horizontal-color.svg
+    logo: assets/logo/pyreco-horizontal-color.svg
     logo-alt: "PYRECO Lab, Fire and Landscape Ecology Lab"
     title: false
     collapse-below: md
