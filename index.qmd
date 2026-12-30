@@ -20,7 +20,7 @@ The Fire and Landscape Ecology Lab (PYRECO) is a research group at the [Universi
 
 We study how fire regimes are changing, what drives extreme wildfires, and how fire shapes ecosystems. We investigate how forest and landscape management can build resilience by restoring natural fire regimes and integrating prescribed burning, ecological restoration, and landscape-scale planning.
 
-**Why PYRECO?** The name joins *pyro*, fire, and *ecology*, the two threads that run through our research. It also evokes the Pyrenees, a Mediterranean mountain range where fire has played a key role in shaping landscapes and societies, and one of the few places in Europe where the traditional use of fire is still alive. The lab has strong research ties to the region, from [prescribed burning in high-mountain pine forests](projects.qmd) to [strategic fire management planning in the Aran Valley](https://tauler.seu-e.cat/detall?idEns=8103980001&idEdicte=354679).
+**Why PYRECO?** The name joins *pyro*, fire, and *ecology*, the two threads that run through our research. It also evokes the Pyrenees, a Mediterranean mountain range where fire has played a key role in shaping landscapes and societies, and one of the few places in Europe where the traditional use of fire is still alive. The lab has strong research ties to the region, including [strategic fire management planning in the Aran Valley](https://tauler.seu-e.cat/detall?idEns=8103980001&idEdicte=354679).
 :::
 
 ::: {.round-photo}
