@@ -7,7 +7,7 @@ lang: es
 
 ## 1. Titular del sitio web
 
-Este sitio web es propiedad de Andrea Duane, que lo gestiona y dirige FLECO Lab (Fire and Landscape Ecology Lab), grupo de investigación de la Universitat de Lleida.
+Este sitio web es propiedad de Andrea Duane, que lo gestiona y dirige PYRECO Lab (Fire and Landscape Ecology Lab), grupo de investigación de la Universitat de Lleida.
 
 - Titular: Andrea Duane
 - Dirección postal: Departament de Ciències i Enginyeria Agràries i Forestals, Edifici 4, Campus ETSEA, Universitat de Lleida, Av. Rovira Roure 191, 25198 Lleida, España
@@ -17,7 +17,7 @@ Es un sitio web académico sin ánimo de lucro: no tiene cuentas de usuario, no 
 
 ## 2. Contenidos, fotos y logotipos
 
-Los textos, las fotos y el logotipo de FLECO Lab son de Andrea Duane salvo que se indique otra cosa. Los textos tienen licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) y las fotos, todos los derechos reservados. Si quieres reutilizar una foto, escríbenos.
+Los textos, las fotos y el logotipo de PYRECO Lab son de Andrea Duane salvo que se indique otra cosa. Los textos tienen licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) y las fotos, todos los derechos reservados. Si quieres reutilizar una foto, escríbenos.
 
 Las fotos de otros autores llevan su crédito en el pie y se usan con permiso o con su propia licencia. La foto del Mosquito Fire (California, 2022) es de dominio público.
 
@@ -51,7 +51,7 @@ Al visitar cualquier web, tu navegador envía tu dirección IP a los servidores 
 
 - **GitHub Pages** (GitHub, Inc., EE. UU.) aloja la web y registra la dirección IP de los visitantes por motivos de seguridad. GitHub está certificada en el Marco de Privacidad de Datos UE-EE. UU. y usa además las cláusulas contractuales tipo de la Comisión Europea.
 - **Formspree** (Formspree, Inc., EE. UU.) recibe los mensajes del formulario y los reenvía al email del laboratorio. Está alojado en Amazon Web Services en Estados Unidos y se acoge a las cláusulas contractuales tipo como encargado del tratamiento.
-- **Behold** (behold.so) sirve las últimas publicaciones de nuestra cuenta de Instagram, \@fleco_lab, que aparecen en la portada. Al cargarse la portada, tu navegador pide el feed y las imágenes a los servidores de Behold, que reciben tu dirección IP. Behold indica que guarda las direcciones IP temporalmente en sus registros por motivos de seguridad y que se acoge a las cláusulas contractuales tipo para las transferencias fuera de Europa.
+- **Behold** (behold.so) sirve las últimas publicaciones de nuestra cuenta de Instagram, \@pyrecolab, que aparecen en la portada. Al cargarse la portada, tu navegador pide el feed y las imágenes a los servidores de Behold, que reciben tu dirección IP. Behold indica que guarda las direcciones IP temporalmente en sus registros por motivos de seguridad y que se acoge a las cláusulas contractuales tipo para las transferencias fuera de Europa.
 - **Correo electrónico.** Los mensajes del formulario llegan a la cuenta de correo del laboratorio en la Universitat de Lleida, donde se guardan en el servicio de correo de la universidad.
 
 ### 3.5 Tus derechos

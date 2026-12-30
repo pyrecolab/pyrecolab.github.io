@@ -6,7 +6,7 @@ title: "Legal notice and privacy"
 
 ## 1. Owner of this website
 
-This website is owned and run by Andrea Duane, who leads FLECO Lab (Fire and Landscape Ecology Lab), a research group at the Universitat de Lleida.
+This website is owned and run by Andrea Duane, who leads PYRECO Lab (Fire and Landscape Ecology Lab), a research group at the Universitat de Lleida.
 
 - Owner: Andrea Duane
 - Postal address: Department of Agricultural and Forest Sciences and Engineering, Building 4, ETSEA Campus, Universitat de Lleida, Av. Rovira Roure 191, 25198 Lleida, Spain
@@ -16,7 +16,7 @@ This is a non-commercial academic website. It has no user accounts, sells nothin
 
 ## 2. Content, photos and logos
 
-Texts, photos and the FLECO Lab logo are by Andrea Duane unless otherwise stated. Texts under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), photos all rights reserved. If you would like to reuse a photo, please get in touch.
+Texts, photos and the PYRECO Lab logo are by Andrea Duane unless otherwise stated. Texts under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), photos all rights reserved. If you would like to reuse a photo, please get in touch.
 
 Photos by other authors are credited in their captions and used with permission or under their own licence. The Mosquito Fire photo (California, 2022) is in the public domain.
 
@@ -50,7 +50,7 @@ When you visit any website, your browser sends your IP address to the servers th
 
 - **GitHub Pages** (GitHub, Inc., USA) hosts the website and logs the IP address of visitors for security purposes. GitHub is certified under the EU-US Data Privacy Framework and also uses the European Commission's Standard Contractual Clauses.
 - **Formspree** (Formspree, Inc., USA) receives contact form messages and forwards them to the lab email address. It is hosted on Amazon Web Services in the United States and relies on Standard Contractual Clauses as a data processor.
-- **Behold** (behold.so) delivers the latest posts from our Instagram account, \@fleco_lab, shown on the home page. When the home page loads, your browser requests the feed and images from Behold's servers, which receive your IP address. Behold states that it keeps IP addresses temporarily in server logs for security, and relies on Standard Contractual Clauses for transfers outside Europe.
+- **Behold** (behold.so) delivers the latest posts from our Instagram account, \@pyrecolab, shown on the home page. When the home page loads, your browser requests the feed and images from Behold's servers, which receive your IP address. Behold states that it keeps IP addresses temporarily in server logs for security, and relies on Standard Contractual Clauses for transfers outside Europe.
 - **Email.** Messages from the form arrive at the lab email account at the Universitat de Lleida, where they are stored under the University's email service.
 
 ### 3.5 Your rights

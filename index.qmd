@@ -1,5 +1,5 @@
 ---
-pagetitle: "FLECO Lab · Fire and Landscape Ecology Lab"
+pagetitle: "PYRECO Lab · Fire and Landscape Ecology Lab"
 page-layout: full
 ---
 
@@ -16,7 +16,7 @@ page-layout: full
 ::: {.inner}
 ::: {.intro}
 ::: {}
-The Fire and Landscape Ecology Lab (FLECO) is a research group at the [Universitat de Lleida](https://www.udl.cat/).
+The Fire and Landscape Ecology Lab (PYRECO) is a research group at the [Universitat de Lleida](https://www.udl.cat/).
 
 We study how fire regimes are changing, what drives extreme wildfires, and how fire shapes ecosystems. We investigate how forest and landscape management can build resilience by restoring natural fire regimes and integrating prescribed burning, ecological restoration, and landscape-scale planning.
 :::
@@ -84,7 +84,7 @@ Monitoring fire and vegetation with satellites and drones, to standardise and co
 
 ```{=html}
 <div class="ig-feed" data-feed="https://feeds.behold.so/ZnR4Zaz2hnaOQVMq46qu" data-max="3"></div>
-<p class="ig-follow">Follow <a href="https://www.instagram.com/fleco_lab/">@fleco_lab</a> on Instagram.</p>
+<p class="ig-follow">Follow <a href="https://www.instagram.com/pyrecolab/">@pyrecolab</a> on Instagram.</p>
 <script>
 (function () {
   var box = document.querySelector('.ig-feed');
@@ -100,7 +100,7 @@ Monitoring fire and vegetation with satellites and drones, to standardise and co
         var a = document.createElement('a');
         a.className = 'ig-post'; a.href = p.permalink; a.target = '_blank'; a.rel = 'noopener';
         var im = document.createElement('img');
-        im.src = img; im.loading = 'lazy'; im.alt = p.altText || 'Instagram post by FLECO Lab';
+        im.src = img; im.loading = 'lazy'; im.alt = p.altText || 'Instagram post by PYRECO Lab';
         a.appendChild(im);
         var text = (p.prunedCaption || p.caption || '').trim();
         if (text) { var c = document.createElement('p'); c.className = 'ig-caption'; c.textContent = text; a.appendChild(c); }
@@ -124,7 +124,7 @@ Monitoring fire and vegetation with satellites and drones, to standardise and co
 ::: {.inner .partners}
 ## Funding {.section}
 
-FLECO Lab is funded by the Serra Húnter Senior Programme of the Generalitat de Catalunya.
+PYRECO Lab is funded by the Serra Húnter Senior Programme of the Generalitat de Catalunya.
 
 ::: {.partner-logos .light}
 [![](assets/img/partners/serra-hunter-senior.png){fig-alt="Serra Húnter Senior logo"}](https://web.gencat.cat/ca/generalitat/com-ens-organitzem/departaments/recerca-universitats/pla-serra-hunter/psh-senior)
@@ -136,7 +136,7 @@ FLECO Lab is funded by the Serra Húnter Senior Programme of the Generalitat de 
 ::: {.inner .partners}
 ## Collaborating institutions {.section}
 
-FLECO Lab collaborates with the Forest Science and Technology Centre of Catalonia (CTFC) and the University of California, Davis.
+PYRECO Lab collaborates with the Forest Science and Technology Centre of Catalonia (CTFC) and the University of California, Davis.
 
 ::: {.partner-logos}
 [![](assets/img/partners/ctfc.png){fig-alt="CTFC logo"}](https://www.ctfc.cat/)
@@ -157,6 +157,6 @@ Av. Rovira Roure 191, 25198 Lleida, Spain
 
 [Lab member contact info](people.qmd) · [More contact details](contact.qmd)
 
-Follow us on Instagram: [\@fleco_lab](https://www.instagram.com/fleco_lab/).
+Follow us on Instagram: [\@pyrecolab](https://www.instagram.com/pyrecolab/).
 :::
 :::

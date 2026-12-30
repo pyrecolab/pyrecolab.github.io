@@ -1,4 +1,4 @@
-# Web de FLECO Lab (Quarto)
+# Web de PYRECO Lab (Quarto)
 
 ## Qué hay aquí
 
@@ -13,7 +13,7 @@
 | `outreach.qmd` | Outreach & media |
 | `repos.qmd` | Repos (código y datos) |
 | `contact.qmd` | Contact |
-| `assets/fleco.scss` | Colores, tipografías y estilo. |
+| `assets/lab.scss` | Colores, tipografías y estilo. |
 | `assets/logo/` | Logos usados en la web (copiados del kit). |
 | `assets/img/` | Fotos (de momento vacía). |
 | `.github/workflows/publish.yml` | Publica la web sola en cada cambio. |
@@ -100,7 +100,7 @@ Fotos: JPG. Retratos cuadrados (mínimo 400 × 400 px; se muestran en círculo).
 Cuando tengas el dominio:
 
 1. Renombrar `CNAME.example` a `CNAME` y escribir dentro solo el dominio
-   (por ejemplo `www.flecolab.org`).
+   (por ejemplo `www.pyrecolab.org`).
 2. En `_quarto.yml`: añadir `- CNAME` en la lista `resources` y cambiar
    `site-url`.
 3. En GitHub: Settings > Pages > Custom domain, y en el proveedor del dominio

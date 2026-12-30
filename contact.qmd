@@ -7,7 +7,7 @@ title: "Contact"
 ## Address
 
 <address>
-FLECO Lab · Fire and Landscape Ecology Lab<br>
+PYRECO Lab · Fire and Landscape Ecology Lab<br>
 Department of Agricultural and Forest Sciences and Engineering<br>
 Building 4, ETSEA Campus<br>
 Universitat de Lleida<br>
