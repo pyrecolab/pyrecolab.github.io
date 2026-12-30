@@ -16,7 +16,7 @@ Understanding the spatial and temporal patterns of fire is crucial to understand
 
 Characterising a fire regime starts with quantifying the patterns of fire. In our [baseline project in California](projects.qmd), we are providing new evidence on how often vegetation burned before Euro-American settlement, which types of vegetation covered the state, how large the mean annual burned area was, and how much those fires emitted.
 
-We have characterised the factors that drive the occurrence of different fire spread types, such as convective, topography-driven and wind-driven fires ([Duane et al. 2015](https://doi.org/10.1071/wf14040); [Duane & Brotons 2018](https://doi.org/10.1016/j.agrformet.2018.02.014)), and evaluated how past fires influence subsequent fires ([Duane et al. 2019a](https://doi.org/10.1007/s10021-019-00340-6)). In a comprehensive study across Spain, we assessed how extreme fire severity varies among major ecosystem types and how it has changed over recent decades ([Alvarez et al. 2024](https://doi.org/10.1016/j.agrformet.2024.110185)).
+In Catalonia, Spain, we have characterised the factors that drive the occurrence of different fire spread types, such as convective, topography-driven and wind-driven fires ([Duane et al. 2015](https://doi.org/10.1071/wf14040); [Duane & Brotons 2018](https://doi.org/10.1016/j.agrformet.2018.02.014)), and evaluated how past fires influence subsequent fires ([Duane et al. 2019a](https://doi.org/10.1007/s10021-019-00340-6)). In a comprehensive study across Spain, we assessed how extreme fire severity varies among major ecosystem types and how it has changed over recent decades ([Alvarez et al. 2024](https://doi.org/10.1016/j.agrformet.2024.110185)).
 
 We also develop spatially explicit tools to model fire regimes ([Duane et al. 2016](https://doi.org/10.1016/j.envsoft.2016.10.001)). Using them, we have projected fire regimes into the future under climate and land-use change ([Gil-Tena et al. 2016](https://doi.org/10.1007/s10342-016-0943-1); [Duane et al. 2019b](https://doi.org/10.1016/j.scitotenv.2019.04.348); [Morán-Ordóñez et al. 2020](https://doi.org/10.1002/ldr.3694)).
 
@@ -26,11 +26,7 @@ We also develop spatially explicit tools to model fire regimes ([Duane et al. 20
 
 <p class="rl-credit">Mosquito Fire, California, 2022. Photo: public domain</p>
 
-Some fires break the rules we thought we knew. Extreme wildfire events outpace suppression, cross whole landscapes in hours and leave lasting social and ecological marks. Understanding why they happen, and what makes them different from the fires of the past, is one of the central questions of our lab.
-
-We have examined the global drivers behind these novel events, from weather and climate to fuel accumulation and landscape change ([Duane et al. 2021](https://doi.org/10.1007/s10584-021-03066-4)). Naming them consistently matters too: we have contributed to the debate on what the word “megafire” should mean ([Linley et al. 2022](https://doi.org/10.1111/geb.13499)), and developed a way to identify fires that are unusually large for their regional context in Europe, based on return period functions ([Duane et al. 2025](https://doi.org/10.1016/j.apgeog.2025.103539)).
-
-We also measure extreme fire behaviour directly. Working with the progression of 30 wildfires from around the world, we found new evidence of how fast these fires can spread and grow ([Duane et al. 2024](https://doi.org/10.3808/jei.202400526)).
+Extreme wildfire events are often the most visible face of changing fire regimes. They outpace suppression, burn across whole landscapes in a matter of hours and leave lasting social and ecological impacts. We investigate how these events can be defined ([Linley et al. 2022](https://doi.org/10.1111/geb.13499)) and characterised ([Duane et al. 2025](https://doi.org/10.1016/j.apgeog.2025.103539)), and why they occur. We have examined the global drivers behind these novel events, from weather and climate to fuel accumulation and landscape change ([Duane et al. 2021](https://doi.org/10.1007/s10584-021-03066-4)). We also describe methods to quantify how extreme wildfires progress, and have found new evidence of how fast these fires can spread and grow ([Duane et al. 2024](https://doi.org/10.3808/jei.202400526)).
 
 ### Fire impacts on ecosystems
 
