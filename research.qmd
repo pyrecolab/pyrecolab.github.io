@@ -73,6 +73,18 @@ Remote sensing and new technologies make it possible to standardise and harmonis
 
 Drones bridge the gap between field plots and satellite images. We have explored how imagery from unmanned aircraft can serve as ground truth to classify burn severity in Landsat images ([Pla et al. 2017](https://doi.org/10.4995/raet.2017.7140)), and how multispectral vegetation indices from drones can detect thresholds of tree crown defoliation ([Otsu et al. 2019](https://doi.org/10.3390/drones3040080)).
 
+### Ecosystem functioning and landscape ecology
+
+![](assets/img/rl-ecosystems.jpg){.rl-photo fig-alt="Open pine forest with grass and shrub understory"}
+
+<p class="rl-credit">Photo: Andrea Duane</p>
+
+Fire is only one of the forces that shape a landscape. Climate, soils, land use and the slow work of growth and succession decide which species live in a place, how they are arranged, and how energy and matter move through the system. Part of our work steps back from fire to look at these patterns and processes more broadly, and at the landscape as a whole: how its pieces fit together and how that arrangement changes over time.
+
+Landscape structure can be described in many ways, and choosing the right measures matters. We have reviewed how graph metrics can capture ecologically meaningful features of landscape configuration and connectivity ([de la Barra et al. 2022](https://doi.org/10.3390/land11030338)). We have also modelled how forests regenerate and grow, linking the dynamics of individual stands to change across the landscape ([Canelles et al. 2019](https://doi.org/10.1016/j.ecolmodel.2019.05.001)), and how pine–oak forest mosaics are likely to change under global change ([Gil-Tena et al. 2016](https://doi.org/10.1007/s10342-016-0943-1)).
+
+Shrublands are a large part of this picture, yet they have been studied far less than forests. In California, we are designing a framework to measure and monitor shrubland biomass carbon across the state, and in Spain we contributed to the methods used to assess the conservation status of forest and shrubland habitats (see [Projects](projects.qmd)).
+
 ## Publications
 
 Peer-reviewed journal articles. Full list on [ORCID](https://orcid.org/0000-0001-7687-4546).

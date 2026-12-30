@@ -38,7 +38,7 @@ We study how fire regimes are changing, what drives extreme wildfires, and how f
 ::: {.inner}
 ::: {.cards .five}
 ::: {.card-item}
-[![](assets/img/line-regimes.jpg){fig-alt="Open pine forest with grass and shrub understory"}](research.qmd)
+[![](assets/img/line-regimes.jpg){fig-alt="Burned forest and fields after a wildfire"}](research.qmd)
 
 ### Fire regimes and their change
 
@@ -75,6 +75,14 @@ Recovering fire as a natural process, from prescribed burning to landscape plann
 ### Remote sensing of fire and vegetation
 
 Monitoring fire and vegetation with satellites and drones, to standardise and compare observations across places and years.
+:::
+
+::: {.card-item}
+[![](assets/img/line-ecosystems.jpg){fig-alt="Open pine forest with grass and shrub understory"}](research.qmd)
+
+### Ecosystem functioning and landscape ecology
+
+Patterns and processes in ecosystems and landscapes, from forest dynamics and landscape structure to shrubland carbon.
 :::
 :::
 :::
