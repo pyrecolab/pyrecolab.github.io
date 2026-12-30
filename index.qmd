@@ -18,7 +18,7 @@ page-layout: full
 ::: {}
 The Fire and Landscape Ecology Lab (PYRECO) is a research group at the [Universitat de Lleida](https://www.udl.cat/).
 
-We study how fire regimes are changing, what drives extreme wildfires, and how fire shapes ecosystems. We investigate how forest and landscape management can build resilience by restoring natural fire regimes and integrating prescribed burning, ecological restoration, and landscape-scale planning.
+We study how fire regimes are changing, what drives extreme wildfires, and how fire shapes ecosystems. We also investigate how forest and landscape management, including prescribed burning, can help build resilient landscapes.
 
 **Why PYRECO?** The name joins *pyro*, fire, and *ecology*, the two threads that run through our research. It also evokes the Pyrenees, a Mediterranean mountain range where fire has played a key role in shaping landscapes and societies, and one of the few places in Europe where the traditional use of fire is still alive. The lab has strong research ties to the region.
 :::
@@ -50,7 +50,7 @@ Characterising, modelling and projecting fire regimes and how they depart from h
 
 ### Extreme wildfire events
 
-Causes and consequences of extreme wildfire events around the world.
+Patterns and causes of extreme wildfire events around the world.
 :::
 
 ::: {.card-item}
@@ -82,7 +82,7 @@ Monitoring fire and vegetation with satellites and drones, to standardise and co
 
 ### Ecosystem functioning and landscape ecology
 
-Patterns and processes in ecosystems and landscapes, from forest dynamics and landscape structure to shrubland carbon.
+Patterns and processes in ecosystems and landscapes, from forest dynamics to landscape ecology.
 :::
 :::
 :::
